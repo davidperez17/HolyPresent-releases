@@ -1,0 +1,11 @@
+{
+  "version": "1.2.0",
+  "notes": "• Buscar actualizaciones",
+  "pub_date": "2026-12-19T20:53:31.176Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd05qTXNMdjlYWTN4Vm50b29Yb0VVUUYydDF5d2FDemJucWRSa0U1SUJ5S0NYNER5cFVtcW5JbmJWdktidkpaWE5vRjRrYldOejd1WlJXWUtsZDlkQ3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzEzNjEwCWZpbGU6SG9seVByZXNlbnRfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCmxCM05MTzI3UHZaMjlGanNNV1owNUd2KzhmTElrYThCbi8yMEF2QUdHUm9FelUzRlE4MzAxSlUzdDJpZW1jRzVJUFFLaURCdDQyV0MyWDlRT05SK0RnPT0K",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.2.0_x64-setup.exe"
+    }
+  }
+}
