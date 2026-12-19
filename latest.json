@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "notes": "• Buscar actualizaciones",
-  "pub_date": "2026-12-19T20:53:31.176Z",
+  "version": "1.2.1",
+  "notes": "• Mejor con teclado y lector de pantalla\n• Tutorial más seguro",
+  "pub_date": "2026-12-19T21:10:06.323Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd05qTXNMdjlYWTN4Vm50b29Yb0VVUUYydDF5d2FDemJucWRSa0U1SUJ5S0NYNER5cFVtcW5JbmJWdktidkpaWE5vRjRrYldOejd1WlJXWUtsZDlkQ3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzEzNjEwCWZpbGU6SG9seVByZXNlbnRfMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCmxCM05MTzI3UHZaMjlGanNNV1owNUd2KzhmTElrYThCbi8yMEF2QUdHUm9FelUzRlE4MzAxSlUzdDJpZW1jRzVJUFFLaURCdDQyV0MyWDlRT05SK0RnPT0K",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd01sSmpac2djbmJNOU1aaldjVWR4MHpsTU0zL2JPQ0xpeW1MTDlWbWREVHJYb3RzUi90YjFocEhya1VxbU1aNjJ0S0Y2VnlGOXBqamlYSSt2bXpITGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzE0NjA1CWZpbGU6SG9seVByZXNlbnRfMS4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4xClU1SnltS2pmUE92UVF4c29BdW15anhWTXBDYnFVTzRNeVoxSnFldWZCR0Z0TXQ3SkM0SWRTcEREa01yWjY4Mkl6RXU1TEZCWm4vZWl0UzJFd2RBckNRPT0K",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.2.1_x64-setup.exe"
     }
   }
 }
