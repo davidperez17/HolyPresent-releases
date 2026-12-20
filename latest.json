@@ -1,11 +1,11 @@
 {
-  "version": "1.2.5",
-  "notes": "• La bienvenida del tutorial sale una sola vez",
-  "pub_date": "2026-12-19T22:42:14.596Z",
+  "version": "1.3.0",
+  "notes": "• Carpetas en Medios\n• Tres distribuciones de pantalla",
+  "pub_date": "2026-12-20T02:07:49.656Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd09sS1ZtZ1Qxb0swQld4RHQxWWFsckxrTTVNdTViSVBISlM0dHJzRWlnNlZlTS9EZFNSQlhLMTVkUUdKY2NlR3NQeUg1UUhPY2NSWXYwbjkyangrd2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIwMTM0CWZpbGU6SG9seVByZXNlbnRfMS4yLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi41CmdzaUlXdVZZQ1dSamMzaEs3WjRPLzBYVHFRQXI4WW9XYll5UUkvaG5jRjRCWUtOR2E1cGNRRldYd29aVFRPcGk4SVlyZjBERGhjUksrN3hyM1RpK0JRPT0K",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.2.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0lEbUgwOFRsSFJrY0NLVTBwREoxd1poZTQ2a1pvVkdmbDhRd3FEN1BsR3Y5KzEyT3VNc00yUm84MVBMcHdKbVFXdzFWK2wyRHhOMkdQcjlRN1Y3WVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzMyNDY5CWZpbGU6SG9seVByZXNlbnRfMS4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4wCngwbkcvcWRFNE1Mb01iUWcrSEh4VFh3VHd2NG5aZTdQK1MrZmZ2ZGJTT2ZCUzFibTFmMXdPRG84ME9kU3c3ZThHZk9TWnMrSHpDVzl2UjRRejJYT0R3PT0K",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.3.0_x64-setup.exe"
     }
   }
 }
