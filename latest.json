@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "notes": "• Plantillas y looks",
-  "pub_date": "2026-12-20T03:38:53.922Z",
+  "version": "1.5.0",
+  "notes": "• Editor de diapositivas\n• Modelos de servicio",
+  "pub_date": "2026-12-20T05:30:57.071Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0lBNFh4QXFQdVo4K1gxT3dGV29LM0daZVVhblk0R2krMFNEanNHNUNoL2ZrTFYvOGRjN1pLRVgvaGg3Q29BRmlaMlg2a1h6N0pacVhCOGVEaVNnb1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzM3OTMzCWZpbGU6SG9seVByZXNlbnRfMS40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNC4wCmxydDBHL3k4eDBTMXZ0dEU4TlZueEpjdDBzV1Awd0RseGZSaXp1N0hFRlh5Nk8zYnNnVmR1VldhRUFYdkZDaTMxMlRNVU9LNmw5TlVwMDYvcllGU0R3PT0K",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0hPWFNRbEgybEZPL0xGZEZRREZROFFkaTBPRmo0UllqSW56TzNpb01BTHJtSURWRkxkRDdvbkRXR2JFZWhBcFlrdzBBMitONEk1MUtRY2dYRjNHZmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ0NjU2CWZpbGU6SG9seVByZXNlbnRfMS41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4wCkdaOHE3T1ROWUlYdE95a25uK21yVGUyTDdNenN2S05EWkRCYXFCY1BOQWNsL1J0enFBdXNiU04zZmRMVnpBRHM5UEx6MVRlV1kvaEd3Z3VpM3NGcUR3PT0K",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.5.0_x64-setup.exe"
     }
   }
 }
