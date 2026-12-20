@@ -1,11 +1,11 @@
 {
-  "version": "1.7.0",
-  "notes": "• Edita cómo se mueve el texto\n• Color de fondo en las cajas de texto\n• El editor de diapositivas guarda solo\n• Tipografía más clara\n• Elige sin que se cierre la ventana",
-  "pub_date": "2026-12-20T07:39:27.861Z",
+  "version": "1.8.0",
+  "notes": "• La escena se queda en el canto\n• Tamaño de letra fijo y en tiempo real\n• Agrega diapositivas entre otras\n• Miniaturas como en la pantalla\n• Las plantillas duplicadas se mueven",
+  "pub_date": "2026-12-20T08:17:26.886Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd05iNlczWXRPN0VRVjU2TXRlWFQyMmFuYVAyNC9FYWErVmFzUGdDTnZOUnJ4ZzlCZU9KaHJvTkJZbDcxVmhxMGNIRWl6RkdSS1dzd1JZTTg5anp1YVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzUyMzY3CWZpbGU6SG9seVByZXNlbnRfMS43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNy4wCmpwamhQUmM1Sjh3dGxMMmVlUjNOR2QyVmRyOE15Z25zd21TK3Qyd3NidlpiSFVhRkRJM09pT2ZSVloxSjU2VjBUVGc1ZS9zNTZMeEVhSUhWUlBDN0R3PT0K",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0MySjduSE14U3k0cThzKzUrbDBKaDRReHFPK1ZHRkdmZzVWQlhNcGRrbEFoZmNRL0o4cDlpRHJFNVV4d2lXVC9yWU15UEZrK3B6RGlKemlPdGhjbkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU0NjQ2CWZpbGU6SG9seVByZXNlbnRfMS44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuOC4wCkdjRFJTdUM1RlVvNi9ub2I2U0FrdVBJUHhBem5xSHVlaG9wYnFDNFJSZ3BmYjlaTWxJTVphK1lRWlhZUEc5OUh5M3E0ZHJMV0xiY0UyKzh6U01ra0F3PT0K",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.8.0_x64-setup.exe"
     }
   }
 }
