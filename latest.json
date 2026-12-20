@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "notes": "• Editor de diapositivas\n• Modelos de servicio",
-  "pub_date": "2026-12-20T05:30:57.071Z",
+  "version": "1.6.0",
+  "notes": "• Texto sobre anuncios y prédica\n• Escribe donde están las palabras\n• Botón Editar diapositivas",
+  "pub_date": "2026-12-20T06:40:02.725Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0hPWFNRbEgybEZPL0xGZEZRREZROFFkaTBPRmo0UllqSW56TzNpb01BTHJtSURWRkxkRDdvbkRXR2JFZWhBcFlrdzBBMitONEk1MUtRY2dYRjNHZmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ0NjU2CWZpbGU6SG9seVByZXNlbnRfMS41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4wCkdaOHE3T1ROWUlYdE95a25uK21yVGUyTDdNenN2S05EWkRCYXFCY1BOQWNsL1J0enFBdXNiU04zZmRMVnpBRHM5UEx6MVRlV1kvaEd3Z3VpM3NGcUR3PT0K",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd01PQjFOczgvZDg1a1I0UytiZjBWRExIQ3F1Y1E0NWFKT05ncXJVTDZhOHI5YVBEU2M5QWFlQ0txY21HSGh0d3V2QnZyTWF3bGM0c0xidzNoOXRMUmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzQ4ODAxCWZpbGU6SG9seVByZXNlbnRfMS42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNi4wCjRIazBDYXdqUUxYbUtTZjFQNE84czQyb01ZNmt5VHR0THdqRUhhUFVOTndLV0dYNkZ0SlFwcHdOOEpjdWl0bHN4VHFLb2x3RTIwY3QyTm53bWZPOUF3PT0K",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.6.0_x64-setup.exe"
     }
   }
 }
