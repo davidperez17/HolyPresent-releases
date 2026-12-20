@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "notes": "• La escena se queda en el canto\n• Tamaño de letra fijo y en tiempo real\n• Agrega diapositivas entre otras\n• Miniaturas como en la pantalla\n• Las plantillas duplicadas se mueven",
-  "pub_date": "2026-12-20T08:17:26.886Z",
+  "version": "1.9.0",
+  "notes": "• Arrastra las diapositivas\n• La plantilla del canto llega a todas\n• La letra no se corta al moverse\n• El editor se queda quieto",
+  "pub_date": "2026-12-20T08:48:22.249Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0MySjduSE14U3k0cThzKzUrbDBKaDRReHFPK1ZHRkdmZzVWQlhNcGRrbEFoZmNRL0o4cDlpRHJFNVV4d2lXVC9yWU15UEZrK3B6RGlKemlPdGhjbkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU0NjQ2CWZpbGU6SG9seVByZXNlbnRfMS44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuOC4wCkdjRFJTdUM1RlVvNi9ub2I2U0FrdVBJUHhBem5xSHVlaG9wYnFDNFJSZ3BmYjlaTWxJTVphK1lRWlhZUEc5OUh5M3E0ZHJMV0xiY0UyKzh6U01ra0F3PT0K",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0hCMzhiU3R4RWk0b2UyTWlMOTFieU1GUTJNY0NzTmtEK0VMMlNqS25ScEpyZGo1SUhUNTdRWndqSVVNN1czdXVQTVVqYzlvNDRtU1FpSkNQcExYM1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU2NTAxCWZpbGU6SG9seVByZXNlbnRfMS45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuOS4wCkVEODNJdzFqNVlLbVFsSzFreGhkOTE2YlZjTWZzK0xYb3pNYU9LQStkNkd1QkRRVlNjRFlocEpDWmJIS1d2Y2JyekZZYktqdU43QURSNVZYR04yYkJBPT0K",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.9.0_x64-setup.exe"
     }
   }
 }
