@@ -1,11 +1,11 @@
 {
-  "version": "1.10.4",
-  "notes": "• Anuncios que esperan por ti",
-  "pub_date": "2026-12-20T16:15:19.366Z",
+  "version": "1.11.0",
+  "notes": "• Todo el servicio, uno tras otro\n• Minimiza los bloques largos",
+  "pub_date": "2026-12-20T16:49:23.046Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd00rNzNJemZ2YS80MitnelAwa2FDQndlSUpveFdzN201ZGJQdisrNDk3MUVYRkxndDh4ZHd6bnNIQjVQOFRMdFp2dlpLUkZyMXlLbUNUYTBFcyt2NmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzMzE4CWZpbGU6SG9seVByZXNlbnRfMS4xMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwLjQKdDNia0RyNzhKMDF3T0hWYWh2a3ZsV2l5dDhGaE4xaWtxdVFJWU5oTVYwUWlBU2lNalZmcHRrK1hwYjRKa3pCeWxDYXhEZVlHWVpIV1J1RjNiMzMrQnc9PQo=",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.10.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0VVQ21RWDBiYUhBWkt3aURPWFdCVnJNQ0t4OFZvNXpCZHhIeFkwa2Zna2JIYmg3U3N1ZytnMEdkUkY4NTJBbTF3c3pRbGhXTjdXVmYyc3Jhb0Iyd3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzg1MzYyCWZpbGU6SG9seVByZXNlbnRfMS4xMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjExLjAKd1dFR3dUNVdCLzlMNUs5SlhuL2s0ZzRjdDloalhKYk5ZY045cTdUQW1Id2FDdFBteTFiZ3d2REJvVTFFaE9mbXMramdxSXpITE9kclYwQndOY2tuQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.11.0_x64-setup.exe"
     }
   }
 }
