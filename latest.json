@@ -1,11 +1,11 @@
 {
-  "version": "1.10.3",
-  "notes": "• Las vistas previas usan el formato de tu pantalla\n• Las miniaturas vuelven a ser como la pantalla",
-  "pub_date": "2026-12-20T16:03:14.878Z",
+  "version": "1.10.4",
+  "notes": "• Anuncios que esperan por ti",
+  "pub_date": "2026-12-20T16:15:19.366Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0JDVUJrTjFKcXhnTUhMRXA2bW9qRHdSL1pTTEZVVUhwSkhXODVQb0paMVJ6U1hJSzhveVJ5WXlhbzFRNW1TMWxuR0dMeS9lSkp6Q1B6eUxEWXdDY3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgyNTk0CWZpbGU6SG9seVByZXNlbnRfMS4xMC4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwLjMKZzVoZU5VbmQzbGQvbmdvOVhhWHJVS0J6MDM0WFEzdFVmMUVpOVlRU29yem4rSDJlYVRwbkcvd2hUazR3MXh0SzB6ditVOEpDM1pxZ1phTDZiWnI3Q1E9PQo=",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.10.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd00rNzNJemZ2YS80MitnelAwa2FDQndlSUpveFdzN201ZGJQdisrNDk3MUVYRkxndDh4ZHd6bnNIQjVQOFRMdFp2dlpLUkZyMXlLbUNUYTBFcyt2NmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzMzE4CWZpbGU6SG9seVByZXNlbnRfMS4xMC40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwLjQKdDNia0RyNzhKMDF3T0hWYWh2a3ZsV2l5dDhGaE4xaWtxdVFJWU5oTVYwUWlBU2lNalZmcHRrK1hwYjRKa3pCeWxDYXhEZVlHWVpIV1J1RjNiMzMrQnc9PQo=",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.10.4_x64-setup.exe"
     }
   }
 }
