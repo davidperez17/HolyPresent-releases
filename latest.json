@@ -1,11 +1,11 @@
 {
-  "version": "1.10.0",
-  "notes": "• Mira dónde va a caer la diapositiva\n• Arrastra al final en la cuadrícula",
-  "pub_date": "2026-12-20T09:16:38.120Z",
+  "version": "1.10.1",
+  "notes": "• El video de fondo ya no se queda trabado\n• Videos de fondo en bucle, sin corte",
+  "pub_date": "2026-12-20T13:31:13.723Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0JDT1ZNVUtXQVFRWGE4SFpTTFNrd0hza1N1MXNGWWVYeWI3MUI1R1Jjc1BRb0tNcm5ta1grN1RFcWpYRzkrZi9hbXhTTFBKU1ZMTkhodWQ0azRrdUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU4MTk3CWZpbGU6SG9seVByZXNlbnRfMS4xMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwLjAKRmhqeHd4Y0hEZHI0M1V3R05XWTdzM0dvRlN1THI5RXZzQURid3Z2YlhVRWpFYkF3aUdCdzFKdWR3MWtvWVpMUUxIMlBWU2w1QWIyOE5wRk1XelhWQ0E9PQo=",
-      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.10.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSHlPSVliZGZMd0FBUHFwVG0yZjQ3L1dQSlRWaU96OEN2eWhteGtzeGI3dmd2aDdzQlRNNVowWUQyQ0paa0N2VTZRSWdlNU52NGpaK2MyaXpFL0YxeTQ1L1BxNTJCdWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzczNDczCWZpbGU6SG9seVByZXNlbnRfMS4xMC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEwLjEKVDVQTkFya0YwRVh4MUozWld3cGVCY3J2eDNaOGIva2JrWUlTUkdTSjBmaVk4dU5ZMUhabDdyWkw2VFF6MDRWektTbmpHRUhIM0xRU01LSHRtais2Q1E9PQo=",
+      "url": "https://raw.githubusercontent.com/davidperez17/HolyPresent-releases/main/HolyPresent_1.10.1_x64-setup.exe"
     }
   }
 }
